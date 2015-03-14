@@ -11,4 +11,4 @@ The GA4GH.DWG.MTT wiki is the resource for all public/static documents and discu
 Meta data means *everything but the sequence* and provides meta data representation which all task teams can consume. It includes meta data for individuals, samples, analyses, instrumentation and
 ontology representation for meta data. Members of the task team represent consumers and providers of meta data in different contexts.
 
-![MTT collaboration](https://www.dropbox.com/s/ywdsbnhso1gqdt9/collabplots.png?dl=1)
+![MTT collaboration](https://www.dropbox.com/s/jrttiftjacbu25m/collabplots.png?dl=1)
